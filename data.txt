@@ -1,0 +1,4 @@
+This is a sample file used for debugging purposes.
+It contains multiple lines of text to test seekg functionality.
+You can jump to any position and read data from there.
+File debugger tool demonstration.

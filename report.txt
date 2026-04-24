@@ -1,0 +1,6 @@
+Content Analysis Report
+------------------------
+Total Characters: 634
+Total Words: 102
+Total Lines: 20
+Punctuation Marks: 21

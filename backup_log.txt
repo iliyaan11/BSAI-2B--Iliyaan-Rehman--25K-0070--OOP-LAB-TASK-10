@@ -1,0 +1,11 @@
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task10.cpp -o task10 } ; if ($?) { .\task10 }
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task11.cpp -o task11 } ; if ($?) { .\task11 }
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task11.cpp -o task11 } ; if ($?) { .\task11 }
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task12.cpp -o task12 } ; if ($?) { .\task12 }
+
+
+
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task12.cpp -o task12 } ; if ($?) { .\task12 }
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task11.cpp -o task11 } ; if ($?) { .\task11 }
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task12.cpp -o task12 } ; if ($?) { .\task12 }
+

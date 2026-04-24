@@ -1,0 +1,155 @@
+
+hello
+my name is iliyaan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task02.cpp -o task02 } ; if ($?) { .\task02 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+d "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task02.cpp -o task02 } ; if ($?) { .\task02 }
+hello my diary is correct
+hi
+eghh
+rrhththrj
+htrh
+tj
+t
+ht
+j
+t
+
+
+t
+
+ello 
+my diary is correct
+ello 
+my diary
+ello 
+my diary 
+exist
+ello
+my diary entry
+exist
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task02.cpp -o task02 } ; if ($?) { .\task02 }
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task02.cpp -o task02 } ; if ($?) { .\task02 }
+cd "c:\Users\N TECH\Desktop\OOP lab\lab10\" ; if ($?) { g++ task02.cpp -o task02 } ; if ($?) { .\task02 }
+hello 
+exist
+exist
+exist   
+
+
+
+
+
+
+hello my name is hussain
+what a productive day 
+exist
+exist
+hello exist
+hello
+my name is hussain
+hello 
+my name 
+hello my name is
+ali

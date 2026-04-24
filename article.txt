@@ -1,0 +1,20 @@
+Line 1: Introduction to programming
+Line 2: Variables and data types
+Line 3: Control structures in C++
+Line 4: Functions and modular programming
+Line 5: Object-oriented programming basics
+Line 6: Classes and objects
+Line 7: Constructors and destructors
+Line 8: File handling in C++
+Line 9: Binary file operations
+Line 10: Pointers and memory management
+Line 11: Arrays and strings
+Line 12: Recursion concepts
+Line 13: Inheritance in OOP
+Line 14: Polymorphism concept
+Line 15: Encapsulation and abstraction
+Line 16: Exception handling
+Line 17: Standard Template Library
+Line 18: Algorithms basics
+Line 19: Data structures overview
+Line 20: End of article
